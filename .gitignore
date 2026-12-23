@@ -1,0 +1,8 @@
+.venv/
+.claude/
+__pycache__/
+.pytest_cache/
+weights/
+data/
+user_data/
+*.log

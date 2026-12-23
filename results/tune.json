@@ -1,0 +1,101 @@
+[
+ {
+  "ctc_weight": 0.1,
+  "length_bonus": 0.0,
+  "clips": 36,
+  "wer": 0.796,
+  "ci95": [
+   0.722,
+   0.866
+  ],
+  "sentences_right": 0.0
+ },
+ {
+  "ctc_weight": 0.1,
+  "length_bonus": 0.5,
+  "clips": 36,
+  "wer": 0.829,
+  "ci95": [
+   0.75,
+   0.903
+  ],
+  "sentences_right": 0.0
+ },
+ {
+  "ctc_weight": 0.1,
+  "length_bonus": 1.0,
+  "clips": 36,
+  "wer": 0.903,
+  "ci95": [
+   0.806,
+   0.995
+  ],
+  "sentences_right": 0.0
+ },
+ {
+  "ctc_weight": 0.3,
+  "length_bonus": 0.0,
+  "clips": 36,
+  "wer": 0.773,
+  "ci95": [
+   0.699,
+   0.843
+  ],
+  "sentences_right": 0.0
+ },
+ {
+  "ctc_weight": 0.3,
+  "length_bonus": 0.5,
+  "clips": 36,
+  "wer": 0.796,
+  "ci95": [
+   0.718,
+   0.87
+  ],
+  "sentences_right": 0.0
+ },
+ {
+  "ctc_weight": 0.3,
+  "length_bonus": 1.0,
+  "clips": 36,
+  "wer": 0.847,
+  "ci95": [
+   0.764,
+   0.926
+  ],
+  "sentences_right": 0.0
+ },
+ {
+  "ctc_weight": 0.5,
+  "length_bonus": 0.0,
+  "clips": 36,
+  "wer": 0.745,
+  "ci95": [
+   0.676,
+   0.806
+  ],
+  "sentences_right": 0.0
+ },
+ {
+  "ctc_weight": 0.5,
+  "length_bonus": 0.5,
+  "clips": 36,
+  "wer": 0.769,
+  "ci95": [
+   0.704,
+   0.829
+  ],
+  "sentences_right": 0.0
+ },
+ {
+  "ctc_weight": 0.5,
+  "length_bonus": 1.0,
+  "clips": 36,
+  "wer": 0.815,
+  "ci95": [
+   0.745,
+   0.884
+  ],
+  "sentences_right": 0.0
+ }
+]

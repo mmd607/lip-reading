@@ -1,0 +1,98 @@
+[
+ {
+  "size": "full",
+  "mouth_px": 40.9,
+  "face_found": 1.0,
+  "clips": 50,
+  "wer": 0.067,
+  "ci95": [
+   0.033,
+   0.107
+  ],
+  "sentences_right": 0.74,
+  "example": [
+   "bin blue at r six now",
+   "bin blue at r six now"
+  ]
+ },
+ {
+  "size": "px24",
+  "mouth_px": 24.0,
+  "face_found": 1.0,
+  "clips": 50,
+  "wer": 0.173,
+  "ci95": [
+   0.117,
+   0.24
+  ],
+  "sentences_right": 0.42,
+  "example": [
+   "bin blue at r six now",
+   "big blue is r six now"
+  ]
+ },
+ {
+  "size": "px18",
+  "mouth_px": 17.8,
+  "face_found": 1.0,
+  "clips": 50,
+  "wer": 0.237,
+  "ci95": [
+   0.17,
+   0.313
+  ],
+  "sentences_right": 0.38,
+  "example": [
+   "bin blue at r six now",
+   "bin blue at r six now"
+  ]
+ },
+ {
+  "size": "px14",
+  "mouth_px": 13.7,
+  "face_found": 1.0,
+  "clips": 50,
+  "wer": 0.26,
+  "ci95": [
+   0.19,
+   0.333
+  ],
+  "sentences_right": 0.32,
+  "example": [
+   "bin blue at r six now",
+   "bin blue at r six nine room"
+  ]
+ },
+ {
+  "size": "px11",
+  "mouth_px": 10.6,
+  "face_found": 1.0,
+  "clips": 50,
+  "wer": 0.29,
+  "ci95": [
+   0.217,
+   0.377
+  ],
+  "sentences_right": 0.26,
+  "example": [
+   "bin blue at r six now",
+   "bin blue in guitar into the title"
+  ]
+ },
+ {
+  "size": "px8",
+  "mouth_px": 7.5,
+  "face_found": 1.0,
+  "clips": 50,
+  "wer": 0.353,
+  "ci95": [
+   0.277,
+   0.433
+  ],
+  "sentences_right": 0.18,
+  "example": [
+   "bin blue at r six now",
+   "bin blue at r six now"
+  ]
+ }
+]

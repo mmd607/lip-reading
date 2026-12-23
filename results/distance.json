@@ -1,0 +1,98 @@
+[
+ {
+  "size": "full",
+  "mouth_px": 40.9,
+  "face_found": 1.0,
+  "clips": 50,
+  "wer": 0.553,
+  "ci95": [
+   0.49,
+   0.62
+  ],
+  "sentences_right": 0.02,
+  "example": [
+   "bin blue at r six now",
+   "bit blue is all six now"
+  ]
+ },
+ {
+  "size": "px24",
+  "mouth_px": 24.0,
+  "face_found": 1.0,
+  "clips": 50,
+  "wer": 0.707,
+  "ci95": [
+   0.643,
+   0.767
+  ],
+  "sentences_right": 0.0,
+  "example": [
+   "bin blue at r six now",
+   "big blue is all solid sound"
+  ]
+ },
+ {
+  "size": "px18",
+  "mouth_px": 17.8,
+  "face_found": 1.0,
+  "clips": 50,
+  "wer": 0.793,
+  "ci95": [
+   0.733,
+   0.853
+  ],
+  "sentences_right": 0.0,
+  "example": [
+   "bin blue at r six now",
+   "big blue is our sun's night room"
+  ]
+ },
+ {
+  "size": "px14",
+  "mouth_px": 13.7,
+  "face_found": 1.0,
+  "clips": 50,
+  "wer": 0.813,
+  "ci95": [
+   0.733,
+   0.893
+  ],
+  "sentences_right": 0.0,
+  "example": [
+   "bin blue at r six now",
+   "big blue is our entire room"
+  ]
+ },
+ {
+  "size": "px11",
+  "mouth_px": 10.6,
+  "face_found": 1.0,
+  "clips": 50,
+  "wer": 0.86,
+  "ci95": [
+   0.793,
+   0.927
+  ],
+  "sentences_right": 0.0,
+  "example": [
+   "bin blue at r six now",
+   "big blue is our entire room"
+  ]
+ },
+ {
+  "size": "px8",
+  "mouth_px": 7.5,
+  "face_found": 1.0,
+  "clips": 50,
+  "wer": 0.95,
+  "ci95": [
+   0.873,
+   1.023
+  ],
+  "sentences_right": 0.0,
+  "example": [
+   "bin blue at r six now",
+   "big blue is all shut down"
+  ]
+ }
+]

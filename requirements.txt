@@ -1,0 +1,9 @@
+torch>=2.5
+numpy>=2.0
+av>=13
+mediapipe>=0.10.20
+faster-whisper>=1.1
+streamlit>=1.50
+altair>=5
+pandas>=2.2
+pytest>=8

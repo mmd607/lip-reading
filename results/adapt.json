@@ -1,0 +1,94 @@
+{
+ "train_clips": 300,
+ "choice": {
+  "before": 0.7708333333333334,
+  "after": 0.2375
+ },
+ "history": [
+  {
+   "epoch": 1,
+   "loss": 23.523156070709227,
+   "wer": 0.6375
+  },
+  {
+   "epoch": 2,
+   "loss": 12.086301307678223,
+   "wer": 0.375
+  },
+  {
+   "epoch": 3,
+   "loss": 10.240116958618165,
+   "wer": 0.26666666666666666
+  },
+  {
+   "epoch": 4,
+   "loss": 9.693587665557862,
+   "wer": 0.2375
+  },
+  {
+   "epoch": 5,
+   "loss": 9.545865325927734,
+   "wer": 0.2375
+  }
+ ],
+ "test_before": {
+  "clips": 100,
+  "wer": 0.565,
+  "ci95": [
+   0.515,
+   0.612
+  ],
+  "sentences_right": 0.01
+ },
+ "test_after": {
+  "clips": 100,
+  "wer": 0.135,
+  "ci95": [
+   0.1,
+   0.168
+  ],
+  "sentences_right": 0.52
+ },
+ "examples": [
+  {
+   "said": "bin blue at f one again",
+   "before": "pin blue is f one again",
+   "after": "bin blue is f one again"
+  },
+  {
+   "said": "bin blue at r six now",
+   "before": "bit blue is all six now",
+   "after": "bin blue is all six now"
+  },
+  {
+   "said": "bin blue at z one soon",
+   "before": "pin blue which had one too",
+   "after": "bin blue at j one soon"
+  },
+  {
+   "said": "bin blue by s two please",
+   "before": "been blue by s two police",
+   "after": "bin blue by s two please"
+  },
+  {
+   "said": "bin blue in k eight now",
+   "before": "been blue in chaos now",
+   "after": "bin blue in k s now"
+  },
+  {
+   "said": "bin blue in y eight please",
+   "before": "pin blue and white aspalism",
+   "after": "bin blue in white as police"
+  },
+  {
+   "said": "bin blue with m two please",
+   "before": "bit blue with up two please",
+   "after": "bin blue with up two please"
+  },
+  {
+   "said": "bin green at g nine again",
+   "before": "bill green and g nine again",
+   "after": "bin green in g nine again"
+  }
+ ]
+}
