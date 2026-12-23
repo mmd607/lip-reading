@@ -4,6 +4,10 @@ Give the panel a video of someone speaking English. It finds the face, also a sm
 the lips **without using the sound**, and says which topic the words point to. It can learn from your own videos, and it
 says "not recognisable" when the picture does not contain the answer.
 
+![demo](docs/demo.gif)
+
+*The first six test clips of a speaker the model never saw, mistakes included. Red words are wrong.*
+
 ![distance](docs/distance.png)
 
 ## How it works

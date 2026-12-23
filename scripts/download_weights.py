@@ -1,4 +1,7 @@
-"""Fetch the two pretrained files (about 1 GB) and check them. Resumes after a broken connection."""
+"""Fetch the two pretrained files (about 1 GB) and check them. Resumes after a broken connection.
+
+With a name, only that file:  python scripts/download_weights.py face_landmarker.task
+"""
 
 from __future__ import annotations
 
@@ -41,7 +44,8 @@ def fetch(url: str, path: Path) -> None:
 
 if __name__ == "__main__":
     WEIGHTS.mkdir(exist_ok=True)
-    for name, (url, sha) in FILES.items():
+    for name in sys.argv[1:] or FILES:
+        url, sha = FILES[name]
         target, part = WEIGHTS / name, WEIGHTS / f"{name}.part"
         if target.exists() and digest(target) == sha:
             print(f"{name}: already here")
