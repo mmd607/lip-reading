@@ -1,4 +1,13 @@
+<p align="center"><img src="docs/banner.svg" width="100%" alt="What are they talking about? Lip reading from video"></p>
+
 # What are they talking about? Lip reading from video
+
+[![tests](https://github.com/mmd607/lip-reading/actions/workflows/tests.yml/badge.svg)](https://github.com/mmd607/lip-reading/actions/workflows/tests.yml)
+![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
+![Licence](https://img.shields.io/badge/licence-MIT-2f7a54)
+
+[How it works](#how-it-works) · [Run it](#run-it) · [Results on GRID](#results-on-grid) · [What these numbers do not say](#what-these-numbers-do-not-say)
 
 Give the panel a video of someone speaking English. It finds the face, also a small one at the far end of a hall, reads
 the lips **without using the sound**, and says which topic the words point to. It can learn from your own videos, and it
